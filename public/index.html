@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DevPulse — Технический дайджест</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#1f1f1f" />
+  <link rel="icon" href="/icons/icon-192.png" type="image/png" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <p class="eyebrow">Технический дайджест</p>
+      <h1>DevPulse</h1>
+    </div>
+    <div class="toolbar">
+      <p id="network-status" class="pill" role="status">Проверка сети…</p>
+      <button id="install-btn" type="button" hidden>Установить приложение</button>
+    </div>
+  </header>
+
+  <main>
+    <p id="sw-status" class="sw-status" role="status">Регистрация Service Worker…</p>
+
+    <div class="actions">
+      <button id="refresh-btn" type="button">Обновить данные</button>
+    </div>
+
+    <section aria-labelledby="news-heading">
+      <div class="section-head">
+        <h2 id="news-heading">Новости</h2>
+        <p class="strategy">Network-First</p>
+      </div>
+      <p class="meta">Время последнего ответа сервера: <time id="news-time">—</time></p>
+      <p id="news-message" class="message">Загрузка новостей…</p>
+      <ul id="news-list" class="cards"></ul>
+    </section>
+
+    <section aria-labelledby="tips-heading">
+      <div class="section-head">
+        <h2 id="tips-heading">Советы</h2>
+        <p class="strategy">Stale-While-Revalidate</p>
+      </div>
+      <p class="meta">Время последнего ответа сервера: <time id="tips-time">—</time></p>
+      <p id="tips-message" class="message">Загрузка советов…</p>
+      <ul id="tips-list" class="cards"></ul>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
